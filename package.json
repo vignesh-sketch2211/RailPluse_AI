@@ -1,0 +1,15 @@
+{
+  "name": "railmadad-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RailMadad AI — Next-Gen Railway Complaint & Incident Command System",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "seed": "npm --prefix backend run seed",
+    "dev": "concurrently -n \"API,WEB\" -c \"cyan,yellow\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently -n \"API,WEB\" -c \"cyan,yellow\" \"npm --prefix backend start\" \"npm --prefix frontend run preview\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
