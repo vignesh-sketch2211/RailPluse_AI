@@ -20,7 +20,7 @@ const trainRoutes = require('./routes/trainRoutes');
 const app = express();
 const server = http.createServer(app);
 
-const allowedOrigin = process.env.CLIENT_URL || 'http://localhost:5173';
+const allowedOrigin = process.env.CLIENT_URL || 'https://railpluseai-frontend-kop4.vercel.app/login';
 
 const io = new Server(server, {
   cors: {
